@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" role="img" aria-label="Cosas que he construido.">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d62839"/><stop offset=".55" stop-color="#ff5d8f"/><stop offset="1" stop-color="#ff9e7a"/></linearGradient><style>.k{font:600 13px 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;fill:#d62839;letter-spacing:.6px}.h{font:700 40px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;letter-spacing:-1.4px}</style></defs>
-<text x="4" y="24" class="k">02 · PROYECTOS</text>
+<text x="4" y="24" class="k">01 · PROYECTOS</text>
 <text x="2" y="74" class="h"><tspan fill="#2b1a17">Cosas que </tspan><tspan fill="url(#g)">he construido.</tspan></text>
 </svg>

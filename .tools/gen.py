@@ -1,4 +1,4 @@
-# Genera las imágenes SVG del README de perfil (estilo de la exposición IKEA).
+# Genera las imágenes SVG del README de perfil (estilo crema · rojo · rosado).
 import random, os, html
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "assets")
@@ -68,9 +68,9 @@ def hero():
 <text x="56" y="96" class="ey">Hola, soy</text>
 <text x="56" y="164" class="h" fill="{t["fg"]}">Juan Diego</text>
 <text x="56" y="232" class="h" fill="url(#g)">Carmona Villegas.</text>
-<text x="56" y="282" class="lead">Casi ingeniero informático · Coworker en IKEA.</text>
-<text x="56" y="310" class="lead">Construyo herramientas que hacen el trabajo más sencillo.</text>
-<text x="56" y="348" class="mono">~/apu754 $ git commit -m "listo para el siguiente paso"<tspan class="blink" fill="{t["pink"]}"> ▍</tspan></text>
+<text x="56" y="282" class="lead">Ingeniería informática · Desarrollo web, datos e IA.</text>
+<text x="56" y="310" class="lead">Interfaces limpias, APIs y modelos que resuelven problemas reales.</text>
+<text x="56" y="348" class="mono">~/apu754 $ git commit -m "hola, mundo"<tspan class="blink" fill="{t["pink"]}"> ▍</tspan></text>
 </g></svg>'''
     save("hero.svg", svg)
 
@@ -133,7 +133,7 @@ def stack(theme):
         ("Lenguajes", ["Python", "JavaScript", "TypeScript", "SQL"]),
         ("Web", ["React", "Node.js", "Express", "Vite", "FastAPI", "Flask"]),
         ("Datos e IA", ["TensorFlow · Keras", "scikit-learn", "Gemini", "RAG"]),
-        ("Herramientas", ["Supabase", "Turso", "Docker", "Git", "ESP32"]),
+        ("Herramientas", ["Supabase", "Docker", "Git", "ESP32"]),
     ]
     W = 900
     rows = ""
@@ -155,34 +155,6 @@ def stack(theme):
     save(f"stack-{theme}.svg", svg)
 
 
-# ---------------------------------------------------------------- trayectoria (v1.0 → v4.0)
-def path(theme):
-    t = THEMES[theme]
-    steps = [("v1.0", "Fines de semana", "hecho"), ("v2.0", "Medio tiempo", "hecho"),
-             ("v3.0", "Planificador", "siguiente"), ("v4.0", "Líder", "meta")]
-    W, H = 900, 130
-    out = f'<line x1="70" y1="44" x2="{W-70}" y2="44" stroke="{t["line"]}" stroke-width="3"/>'
-    out += f'<line x1="70" y1="44" x2="{70 + (W-140)/3:.0f}" y2="44" stroke="url(#g)" stroke-width="3"/>'
-    for i, (v, name, st) in enumerate(steps):
-        x = 70 + i * (W - 140) / 3
-        if st == "hecho":
-            dot = f'<circle cx="{x:.0f}" cy="44" r="13" fill="{t["red"]}"/><text x="{x:.0f}" y="49" text-anchor="middle" class="ok">✓</text>'
-        elif st == "siguiente":
-            dot = (f'<circle cx="{x:.0f}" cy="44" r="13" fill="{t["surface"]}" stroke="{t["pink"]}" stroke-width="3">'
-                   f'<animate attributeName="r" values="12;15;12" dur="1.6s" repeatCount="indefinite"/></circle>')
-        else:
-            dot = f'<circle cx="{x:.0f}" cy="44" r="13" fill="{t["surface"]}" stroke="{t["line"]}" stroke-width="3" stroke-dasharray="4 4"/>'
-        out += dot
-        out += f'<text x="{x:.0f}" y="16" text-anchor="middle" class="v">{v}</text>'
-        out += f'<text x="{x:.0f}" y="90" text-anchor="middle" class="n">{e(name)}</text>'
-        lab = {"hecho": "hecho", "siguiente": "siguiente paso", "meta": "la meta"}[st]
-        out += f'<text x="{x:.0f}" y="113" text-anchor="middle" class="s">{lab}</text>'
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Trayectoria en IKEA: fines de semana, medio tiempo, planificador, líder">
-<defs>{grad("g", t)}<style>.v{{font:600 12px {MONO};fill:{t["red"]}}}.n{{font:600 17px {FONT};fill:{t["fg"]};letter-spacing:-.3px}}
-.s{{font:500 13px {FONT};fill:{t["muted"]}}}.ok{{font:700 14px {FONT};fill:#fff}}</style></defs>{out}</svg>'''
-    save(f"path-{theme}.svg", svg)
-
-
 # ---------------------------------------------------------------- cierre
 def outro():
     t = INK
@@ -200,9 +172,6 @@ def outro():
 
 
 PROJECTS = [
-    ("exposicion", "🛋️", "Web interactiva", "Exposición IKEA",
-     "Página que reemplaza las diapositivas: agujero negro, sistema solar 3D, música en vivo y modo presentador.",
-     ["Vite", "JavaScript", "CSS", "Web Audio"]),
     ("cancerdx", "🔬", "Deep learning", "CancerDx",
      "Clasificador de cáncer de pulmón y colon en imágenes histopatológicas con EfficientNetB0 y Gradio.",
      ["Python", "TensorFlow", "Gradio", "Twilio"]),
@@ -218,16 +187,17 @@ PROJECTS = [
     ("rag", "📄", "IA generativa", "Arquitectura RAG",
      "Sube un PDF y hazle preguntas: respuestas generadas con la API de Gemini sobre tu documento.",
      ["Python", "Flask", "Gemini", "PyPDF2"]),
+    ("cnn", "🧠", "Visión por computador", "Clasificación con CNN",
+     "Red convolucional en Keras sobre Caltech-101, con Grad-CAM para ver en qué se fija el modelo.",
+     ["Python", "Keras", "Grad-CAM", "Colab"]),
 ]
 
 if __name__ == "__main__":
     hero(); outro()
     for th in THEMES:
-        title("projects", "02 · Proyectos", "Cosas que", "he construido.", th)
-        title("about", "01 · Sobre mí", "Entre bodegas y", "código.", th)
-        title("stack", "03 · Stack", "Con qué", "trabajo.", th)
-        title("path", "04 · Trayectoria", "Siguiente", "versión.", th)
-        stack(th); path(th)
+        title("projects", "01 · Proyectos", "Cosas que", "he construido.", th)
+        title("stack", "02 · Stack", "Con qué", "trabajo.", th)
+        stack(th)
         for p in PROJECTS:
             card(p[0], *p[1:], th)
     print(sorted(os.listdir(OUT)))

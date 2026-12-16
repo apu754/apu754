@@ -23,7 +23,7 @@
 <text x="56" y="96" class="ey">Hola, soy</text>
 <text x="56" y="164" class="h" fill="#fbefe9">Juan Diego</text>
 <text x="56" y="232" class="h" fill="url(#g)">Carmona Villegas.</text>
-<text x="56" y="282" class="lead">Casi ingeniero informático · Coworker en IKEA.</text>
-<text x="56" y="310" class="lead">Construyo herramientas que hacen el trabajo más sencillo.</text>
-<text x="56" y="348" class="mono">~/apu754 $ git commit -m "listo para el siguiente paso"<tspan class="blink" fill="#ff7eaa"> ▍</tspan></text>
+<text x="56" y="282" class="lead">Ingeniería informática · Desarrollo web, datos e IA.</text>
+<text x="56" y="310" class="lead">Interfaces limpias, APIs y modelos que resuelven problemas reales.</text>
+<text x="56" y="348" class="mono">~/apu754 $ git commit -m "hola, mundo"<tspan class="blink" fill="#ff7eaa"> ▍</tspan></text>
 </g></svg>
