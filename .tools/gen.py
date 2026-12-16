@@ -1,7 +1,7 @@
 # Genera las imágenes SVG del README de perfil (estilo crema · rojo · rosado).
 import random, os, html
 
-OUT = os.path.join(os.path.dirname(__file__), "..", "assets")
+OUT = os.path.join(os.path.dirname(__file__), "..", "img")
 os.makedirs(OUT, exist_ok=True)
 
 FONT = "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif"
