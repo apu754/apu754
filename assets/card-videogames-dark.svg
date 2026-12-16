@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="232" viewBox="0 0 440 232" role="img" aria-label="VideoGame Sales API: Predice ventas globales de videojuegos con RandomForest o un MLP, servida con FastAPI en Docker.">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="rgba(0,0,0,.55)"/></filter>
+<style>.k{font:600 11.5px 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;fill:#ff4d5e;letter-spacing:.6px}.n{font:700 25px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#f7ece6;letter-spacing:-.7px}
+.d{font:400 15px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#b39c96}.c{font:500 12px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#f7ece6}.a{font:600 18px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#b39c96}</style></defs>
+<rect x="6" y="4" width="428" height="210" rx="24" fill="#1e1215" stroke="rgba(255,236,228,.10)" filter="url(#sh)"/>
+<text x="28" y="40" class="k">🎮  MACHINE LEARNING · API</text>
+<text x="28" y="78" class="n">VideoGame Sales API</text>
+<text x="404" y="40" class="a" text-anchor="end">↗</text>
+<text x="28" y="112" class="d">Predice ventas globales de videojuegos con</text><text x="28" y="134" class="d">RandomForest o un MLP, servida con FastAPI en</text><text x="28" y="156" class="d">Docker.</text>
+<rect x="28" y="182" width="59" height="26" rx="13" fill="#28181c"/><text x="58" y="199.5" class="c" text-anchor="middle">Python</text><rect x="95.2" y="182" width="66" height="26" rx="13" fill="#28181c"/><text x="128" y="199.5" class="c" text-anchor="middle">FastAPI</text><rect x="169.60000000000002" y="182" width="102" height="26" rx="13" fill="#28181c"/><text x="221" y="199.5" class="c" text-anchor="middle">scikit-learn</text><rect x="280.0" y="182" width="59" height="26" rx="13" fill="#28181c"/><text x="310" y="199.5" class="c" text-anchor="middle">Docker</text>
+</svg>

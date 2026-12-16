@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="232" viewBox="0 0 440 232" role="img" aria-label="Gestión de Cine: Cartelera, usuarios, puntuaciones y recomendaciones por actores, director y gustos del usuario.">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="rgba(90,25,35,.16)"/></filter>
+<style>.k{font:600 11.5px 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;fill:#d62839;letter-spacing:.6px}.n{font:700 25px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#2b1a17;letter-spacing:-.7px}
+.d{font:400 15px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#7c6862}.c{font:500 12px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#2b1a17}.a{font:600 18px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#7c6862}</style></defs>
+<rect x="6" y="4" width="428" height="210" rx="24" fill="#fffaf4" stroke="rgba(43,26,23,.10)" filter="url(#sh)"/>
+<text x="28" y="40" class="k">🎬  FULL STACK</text>
+<text x="28" y="78" class="n">Gestión de Cine</text>
+<text x="404" y="40" class="a" text-anchor="end">↗</text>
+<text x="28" y="112" class="d">Cartelera, usuarios, puntuaciones y</text><text x="28" y="134" class="d">recomendaciones por actores, director y gustos</text><text x="28" y="156" class="d">del usuario.</text>
+<rect x="28" y="182" width="66" height="26" rx="13" fill="#f0e4d6"/><text x="61" y="199.5" class="c" text-anchor="middle">Node.js</text><rect x="102.4" y="182" width="66" height="26" rx="13" fill="#f0e4d6"/><text x="136" y="199.5" class="c" text-anchor="middle">Express</text><rect x="176.8" y="182" width="38" height="26" rx="13" fill="#f0e4d6"/><text x="196" y="199.5" class="c" text-anchor="middle">SQL</text><rect x="222.4" y="182" width="88" height="26" rx="13" fill="#f0e4d6"/><text x="266" y="199.5" class="c" text-anchor="middle">JavaScript</text>
+</svg>

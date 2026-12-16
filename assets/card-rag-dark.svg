@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="232" viewBox="0 0 440 232" role="img" aria-label="Arquitectura RAG: Sube un PDF y hazle preguntas: respuestas generadas con la API de Gemini sobre tu documento.">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="rgba(0,0,0,.55)"/></filter>
+<style>.k{font:600 11.5px 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;fill:#ff4d5e;letter-spacing:.6px}.n{font:700 25px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#f7ece6;letter-spacing:-.7px}
+.d{font:400 15px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#b39c96}.c{font:500 12px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#f7ece6}.a{font:600 18px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#b39c96}</style></defs>
+<rect x="6" y="4" width="428" height="210" rx="24" fill="#1e1215" stroke="rgba(255,236,228,.10)" filter="url(#sh)"/>
+<text x="28" y="40" class="k">📄  IA GENERATIVA</text>
+<text x="28" y="78" class="n">Arquitectura RAG</text>
+<text x="404" y="40" class="a" text-anchor="end">↗</text>
+<text x="28" y="112" class="d">Sube un PDF y hazle preguntas: respuestas</text><text x="28" y="134" class="d">generadas con la API de Gemini sobre tu</text><text x="28" y="156" class="d">documento.</text>
+<rect x="28" y="182" width="59" height="26" rx="13" fill="#28181c"/><text x="58" y="199.5" class="c" text-anchor="middle">Python</text><rect x="95.2" y="182" width="52" height="26" rx="13" fill="#28181c"/><text x="121" y="199.5" class="c" text-anchor="middle">Flask</text><rect x="155.2" y="182" width="59" height="26" rx="13" fill="#28181c"/><text x="185" y="199.5" class="c" text-anchor="middle">Gemini</text><rect x="222.39999999999998" y="182" width="59" height="26" rx="13" fill="#28181c"/><text x="252" y="199.5" class="c" text-anchor="middle">PyPDF2</text>
+</svg>

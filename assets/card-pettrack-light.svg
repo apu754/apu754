@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="232" viewBox="0 0 440 232" role="img" aria-label="PetTrack: Monitoreo de los hábitos de una mascota en casa con sensores ESP32, Supabase e inteligencia artificial.">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="rgba(90,25,35,.16)"/></filter>
+<style>.k{font:600 11.5px 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;fill:#d62839;letter-spacing:.6px}.n{font:700 25px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#2b1a17;letter-spacing:-.7px}
+.d{font:400 15px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#7c6862}.c{font:500 12px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#2b1a17}.a{font:600 18px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#7c6862}</style></defs>
+<rect x="6" y="4" width="428" height="210" rx="24" fill="#fffaf4" stroke="rgba(43,26,23,.10)" filter="url(#sh)"/>
+<text x="28" y="40" class="k">🐾  IOT · FULL STACK</text>
+<text x="28" y="78" class="n">PetTrack</text>
+<text x="404" y="40" class="a" text-anchor="end">↗</text>
+<text x="28" y="112" class="d">Monitoreo de los hábitos de una mascota en casa</text><text x="28" y="134" class="d">con sensores ESP32, Supabase e inteligencia</text><text x="28" y="156" class="d">artificial.</text>
+<rect x="28" y="182" width="88" height="26" rx="13" fill="#f0e4d6"/><text x="72" y="199.5" class="c" text-anchor="middle">TypeScript</text><rect x="124.0" y="182" width="52" height="26" rx="13" fill="#f0e4d6"/><text x="150" y="199.5" class="c" text-anchor="middle">React</text><rect x="184.0" y="182" width="74" height="26" rx="13" fill="#f0e4d6"/><text x="221" y="199.5" class="c" text-anchor="middle">Supabase</text><rect x="265.6" y="182" width="52" height="26" rx="13" fill="#f0e4d6"/><text x="292" y="199.5" class="c" text-anchor="middle">ESP32</text>
+</svg>

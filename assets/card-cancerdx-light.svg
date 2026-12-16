@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="232" viewBox="0 0 440 232" role="img" aria-label="CancerDx: Clasificador de cáncer de pulmón y colon en imágenes histopatológicas con EfficientNetB0 y Gradio.">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="rgba(90,25,35,.16)"/></filter>
+<style>.k{font:600 11.5px 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;fill:#d62839;letter-spacing:.6px}.n{font:700 25px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#2b1a17;letter-spacing:-.7px}
+.d{font:400 15px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#7c6862}.c{font:500 12px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#2b1a17}.a{font:600 18px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;fill:#7c6862}</style></defs>
+<rect x="6" y="4" width="428" height="210" rx="24" fill="#fffaf4" stroke="rgba(43,26,23,.10)" filter="url(#sh)"/>
+<text x="28" y="40" class="k">🔬  DEEP LEARNING</text>
+<text x="28" y="78" class="n">CancerDx</text>
+<text x="404" y="40" class="a" text-anchor="end">↗</text>
+<text x="28" y="112" class="d">Clasificador de cáncer de pulmón y colon en</text><text x="28" y="134" class="d">imágenes histopatológicas con EfficientNetB0 y</text><text x="28" y="156" class="d">Gradio.</text>
+<rect x="28" y="182" width="59" height="26" rx="13" fill="#f0e4d6"/><text x="58" y="199.5" class="c" text-anchor="middle">Python</text><rect x="95.2" y="182" width="88" height="26" rx="13" fill="#f0e4d6"/><text x="139" y="199.5" class="c" text-anchor="middle">TensorFlow</text><rect x="191.2" y="182" width="59" height="26" rx="13" fill="#f0e4d6"/><text x="221" y="199.5" class="c" text-anchor="middle">Gradio</text><rect x="258.4" y="182" width="59" height="26" rx="13" fill="#f0e4d6"/><text x="288" y="199.5" class="c" text-anchor="middle">Twilio</text>
+</svg>
